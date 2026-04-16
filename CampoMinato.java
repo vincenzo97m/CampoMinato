@@ -1,4 +1,3 @@
-import IO.*;
 import java.util.*;
 
 public class CampoMinato {
@@ -12,8 +11,7 @@ public class CampoMinato {
 	public final static double DIFF_ALTA=0.41;
     public final static double DIFF_ESTREMA=0.6;
     public final static double DIFF_FACILE=0.14;
-    
-	
+
     public static int M = (int)(R*C*DIFF_MEDIA);
 	
 	 private static void stampaGrigliaUi(String[][] griglia) {

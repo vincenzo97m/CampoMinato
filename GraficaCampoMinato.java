@@ -1,6 +1,5 @@
 import javax.swing.*;
 import javax.swing.border.EmptyBorder;
-
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Dimension;
@@ -154,7 +153,7 @@ public class GraficaCampoMinato {
 		for (int i = 0; i < CampoMinato.R; i++)
 			for (int j = 0; j < CampoMinato.C; j++) {
 				if (partitafinita && griglia_ui[i][j].equals(CampoMinato.mina)) {
-					bottoni[i][j].setIcon(caricaIcona("mineicon.png"));
+					bottoni[i][j].setIcon(caricaIcona("resources/mineicon.png"));
 					etichettasconfitta.setVisible(true);
 				}
 				if (!partitafinita) {
@@ -212,7 +211,7 @@ public class GraficaCampoMinato {
 					bottoni[i][j].setIcon(null);
 					bandierinainserita[i][j] = false;
 				} else {
-					bottoni[i][j].setIcon(caricaIcona("flagicon.png"));
+					bottoni[i][j].setIcon(caricaIcona("resources/flagicon.png"));
 					bandierinainserita[i][j] = true;
 				}
 			}

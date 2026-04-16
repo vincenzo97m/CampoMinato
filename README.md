@@ -27,8 +27,5 @@ L’applicazione permette all’utente di interagire con una griglia di celle, s
 ## ▶️ Come eseguire il progetto
 1. Clonare o scaricare il progetto
 2. Aprire il progetto in un IDE
-3. Compilare ed eseguire la classe `GraficaCampoMinato.java`
-
-
-## 📌 Note
-- Il progetto si basa sulla classe `AppGrafica` fornita dal corso
+3. javac GraficaCampoMinato.java
+4. java GraficaCampoMinato.java
